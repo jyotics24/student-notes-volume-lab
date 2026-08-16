@@ -9,3 +9,4 @@ venv/
 # MySQL / Docker
 *.sql.gz
 mysql-data/
+volume/
